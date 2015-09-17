@@ -1,1 +1,1 @@
-Explore the Lumen micro-framework, a step-by-step [walk-through](https://github.com/ct-laravel/lumen/wiki). 
+Explore the Lumen micro-framework step-by-step.
