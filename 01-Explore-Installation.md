@@ -15,4 +15,6 @@ composer global require "laravel/lumen-installer=~1.0"
 > Application ready! Build something amazing.
     
 * Alternative method using Composer install (slower)
-`composer create-project laravel/lumen --prefer-dist explore-installer`
+```
+composer create-project laravel/lumen --prefer-dist explore-installer
+```
