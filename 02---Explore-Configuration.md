@@ -3,7 +3,7 @@
     * `Dotenv::load(__DIR__.'/../');`
     * Created `.env`
 ```
-    OPT_CUSTOM=true
+OPT_CUSTOM=true
 ```
 
 * Lumen configs are found in `vendor/laravel/lumen-framework/config`
