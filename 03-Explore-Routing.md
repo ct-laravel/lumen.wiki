@@ -34,4 +34,20 @@ $app->group(['prefix' => 'resources', 'namespace' => 'App\Http\Controllers'], fu
 });
 ````
 
+### Explore Route Cache
+
+* Explore `setDispatcher` using `FastRoute/cachedDispatcher`
+* Explore `cachedDispatcher` options
+    * `cacheFile` It is required - it wil be loaded instead of parsed each time.
+    * `cacheDisable` It is optional - useful for developer/production mode
+```
+$app->setDispatcher(FastRoute\cachedDispatcher(function (FastRoute\RouteCollector $r) use ($app) {
+    foreach ($app->getRoutes() as $route) {
+        $r->addRoute($route['method'], $route['uri'], $route['action']);
+    }
+}, [
+    'cacheFile'     => __DIR__ . '/route.cache', /* required */
+    'cacheDisabled' => env('IS_DEBUG_ENABLED', true), /* optional, enabled by default */
+]));
+```
 [fastroute]: https://github.com/nikic/FastRoute#fastroute---fast-request-router-for-php
