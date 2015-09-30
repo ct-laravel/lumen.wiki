@@ -1,5 +1,7 @@
 * Download the Lumen installer
-```composer global require "laravel/lumen-installer=~1.0"```
+```
+composer global require "laravel/lumen-installer=~1.0"
+```
 
 * Add the path `~/.composer/vendor/bin`
 
