@@ -14,13 +14,12 @@ $data = $request->input()
 ### Explore Name Routes 
 
 * Create a reference to a named route
-# routes.php
 ```
+// routes.php
 $app->post('/', ['as' => 'resources.store', 'uses' => 'ResourceController@store']);
 ```
-
-# controller.php
 ```
+// controller.php
 $url = route('resource.show', ['resource'=>1])
 ```
 
